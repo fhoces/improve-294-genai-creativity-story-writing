@@ -1,0 +1,13 @@
+address	date downloaded	sha256	file
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	b516dac2ca5927cb53ef55a057c44069c5e5f6d06a22dddd90608292c926cc57	inputs/pkg/readme.txt
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	675310758728205a31aa3745bbfb5fef8871fb54941e025d3a3afc0113014c64	inputs/pkg/already_processed_data/evaluators_stories.dta
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	d40877a303160e688d524ba631936d454284b1884bc4ef4387d90bef7f361acc	inputs/pkg/already_processed_data/creators.dta
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	538bb43773442ee0df93d440e55f9497f618de22b42aad2f2ac2932433fef9e3	inputs/pkg/raw_data/evaluators-2023-07-06.csv
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	8918b9f87d2120d331dc0e3ff19290fb3d3dec8481a534a61e83a98646844b76	inputs/pkg/raw_data/writers-2023-06-28.csv
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	0b915543a9ec6b59b77ad0b3ba0e42979adfe85a506736af8ce604a11fdda3f4	inputs/pkg/scripts/00_control_center.do
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	2983a1fcb4825fa3b11b7d68675c6df3471978e81412d57fbb874f7063ce5e81	inputs/pkg/scripts/ai_human_story_similarity.py
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	f75e27d8950c8440ff50fbc07f4b001d26108e77e6e3ff346d8553b1b06d9ef1	inputs/pkg/scripts/01_writer_process_output.do
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	81166f9ec207f08bd91fbdfed048c532c95062adde08672a4f58ed7451fdd1e4	inputs/pkg/scripts/02_evaluator_process_output.do
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	2040921a2441ab2adfe9f7d48c97c8fc350029f29a1ac8f0e4281c8fcfcccab3	inputs/pkg/scripts/03_analysis.do
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0), inside the zip	2026-11-18	20cfe7c01b18c84146b489af83eed3c310ebb0bfe0216a89dbaa510a6aab82c4	inputs/pkg/scripts/compute_dats.py
+https://zenodo.org/records/11654403 (mirror of https://doi.org/10.5061/dryad.qfttdz0pm, CC0)	2026-11-18	1eeb56f8882b5eb47e971cb85959f7c947c7a95e2ecff4cfdda9a29f18473942	GenAI_creativity_scripts.zip

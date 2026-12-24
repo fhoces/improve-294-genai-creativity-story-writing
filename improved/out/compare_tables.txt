@@ -1,0 +1,20 @@
+== writers ==
+shipped rows: 293  rebuilt rows after dropping human_admitted: 293 
+shipped rows flagged human_admitted: 0 
+same story_id set: TRUE 
+condition equal on all shipped rows: TRUE 
+rebuilt story ids not in shipped (the dropped writers): 3  of which flagged: 3 
+== evaluators ==
+shipped rows: 3600  rebuilt rows: 3600 
+same (eval_id, story_number) keys: TRUE 
+story_id             equal: TRUE   missing pattern equal: TRUE
+eval_novel           equal: TRUE   missing pattern equal: TRUE
+eval_original        equal: TRUE   missing pattern equal: TRUE
+eval_rare            equal: TRUE   missing pattern equal: TRUE
+eval_appropriate     equal: TRUE   missing pattern equal: TRUE
+eval_feasible        equal: TRUE   missing pattern equal: TRUE
+eval_publishable     equal: TRUE   missing pattern equal: TRUE
+eval_novel_index     equal: TRUE   missing pattern equal: TRUE
+eval_useful_index    equal: TRUE   missing pattern equal: TRUE
+== Table S3 from processed vs from raw ==
+max abs difference over all numeric columns: 1.69086e-07 

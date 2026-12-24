@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pdf
+*.zip
+*.dta
+*.csv
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+improved/out/rebuilt/
